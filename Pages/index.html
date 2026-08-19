@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Cleaner | Curso</title>
+    <link rel="stylesheet" href="../CSS/index-checkout-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="../FOTOS/Logo colorido (2).png" alt="Logo Personal Cleaner">
+        </a>
+
+        <nav class="nav">
+            <a href="#">Início</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contato</a>
+        </nav>
+
+        <a href="login.html" class="btn-entrar">Entrar</a>
+
+    </header>
+
+    <main>
+        <!--Banner/hero-->
+        <section class="hero">
+            <div class="hero-content">
+
+                <h1>
+                    Curso de Personal Cleaner
+                </h1>
+
+                <p>
+                    Aprenda técnicas profissionais de limpeza residencial
+                    e transforme sua organização em uma oportunidade de renda.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="sobre">
+            
+            <div class="section-title">
+                <h2>Sobre o nosso curso</h2>
+            </div>
+
+            <div class="curso-card">
+
+                <div class="curso-descricao">
+                    <h3>Sobre o curso:</h3>
+                    <p>
+                        Texto de apresentação do curso.
+                        Aqui será apresentada uma breve explicação
+                        sobre a proposta do curso de Personal Cleaner.
+                    </p>
+                </div>
+
+                <div class="conteudo">
+                    <h3>Conteúdo programático:</h3>
+                    <ol>
+                        <li>Introdução</li>
+                        <li>Produtos de Limpeza</li>
+                        <li>Organização</li>
+                        <li>EPI</li>
+                        <li>Limpeza Profissional</li>
+                    </ol>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="informacoes">
+
+          <article class="info-card">
+                <div class="info-icon">
+                    ♧
+                </div>
+                <h3>Benefícios</h3>
+                <p>
+                    Aprenda técnicas profissionais e desenvolva
+                    habilidades para atuar como Personal Cleaner.
+                </p>
+            </article>
+
+
+            <article class="info-card">
+                <div class="info-icon">
+                    ✓
+                </div>
+                <h3>O que está incluso</h3>
+                <p>
+                    Conteúdos completos, materiais de apoio
+                    e recursos para auxiliar no aprendizado.
+                </p>
+            </article>
+
+
+            <article class="info-card">
+                <div class="info-icon">
+                    $
+                </div>
+                <h3>Formas de pagamento</h3>
+                <p>
+                    Confira o valor do curso e as opções
+                    de pagamento disponíveis.
+                </p>
+            </article>
+
+        </section>
+
+        <section class="cta">
+
+            <h2>Ficou interessado?</h2>
+
+            <button type="button" class="btn-cta" id="btnInteresse">
+                Tenho interesse!
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+    <footer class="footer">
+        
+        <div class="footer-container">
+            <div class="footer-column">
+                <img
+                    src="../FOTOS/Logo colorido (2).png" alt="Logo RNeves" class="footer-logo">
+                <p>
+                    Plataforma de cursos desenvolvida para capacitar profissionais.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>
+                    Contato
+                </h3>
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    contato@rneves.com
+                </p>
+                <p>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    (13) 99999-9999
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>
+                    Redes Sociais
+                </h3>
+
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/rneves_clean/">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 RNeves Personal Cleaner • Todos os direitos reservados.
+        </div>
+
+    </footer>
+    
+    <!--popup/modal de cadastro-->
+    <div id="modalCadastro" class="modal">
+        <div class="modal-conteudo">
+            <button id="btnFechar" class="btn-fechar">&times;</button>
+            <h2>Crie sua conta</h2>
+            <p class="descricao-modal">Cadastre-se para continuar com sua inscrição no curso.</p>
+
+            <!--Login com redes-->
+            <div class="login-social">
+                <button type="button" class="btn-google">
+                    <span>G</span>
+                    Entrar com Google
+                </button>
+                <button type="button" class="btn-facebook">
+                    <span>F</span>
+                    Entrar com Facebook
+                </button>
+            </div>
+
+            <!--Divisão ou-->
+            <div class="divisor">
+                <span></span>
+                <p>ou</p>
+                <span></span>
+            </div>
+
+            <!--Formulário cadastro-->
+            <form id="formCadastro">
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="whatsapp">WhatsApp</label>
+                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="(xx)xxxxx-xxxx">
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" placeholder="Mínimo 6 caracteres">
+                </div>
+
+                <div class="campo">
+                    <label for="confirmarSenha">
+                        <input type="password" id="confirmarSenha" name="confirmarSenha" placeholder="Digite sua senha novamente">
+                    </label>
+                </div>
+
+                <p id="mensagemErro" class="mensagem-erro"></p>
+
+                <button type="submit" class="btn-cadastro">Criar conta</button>
+            </form>
+
+            <p class="login-existente">Já tem conta?</p>
+            <a href="#">Entrar</a>
+
+            <p class="termos">
+                Ao continuar, você concorda com nossos <a href="#">Termos de uso</a> e <a href="#">Política de privacidade.</a>
+            </p>
+        </div>
+    </div>
+    <script src="../JS/index-checkout-main.js"></script>
+</body>
+</html>

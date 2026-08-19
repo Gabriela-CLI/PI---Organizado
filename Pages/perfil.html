@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/perfil-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <script src="../JS/perfil-main.js"></script>
+
+</head>
+
+
+<body>
+    <!--Menu-->
+    <header>
+        <nav class="menu-nav">
+            <form action="" class="pesquisa">
+                <input type="text" class="pesquisar" placeholder="Pesquisar...">
+            </form>
+
+            <div class="links">
+                <a href="Notificaçao.html">
+                    <i class="fa-regular fa-bell"></i>
+                </a>
+                <a href="configuracoes.html">
+                    <i class="fa-solid fa-gear"></i>
+                </a>
+                <a href="./perfil.html"><img src="../FOTOS/Foto de perfil 1.2.jpg"Malt="Foto do usuário"></a>
+                <a class="nome" href="#">Olá, Nome do Usuário <img src="../FOTOS/Icone-dropdown.png" alt="ícone dropdown"></a>
+            </div>
+        </nav>
+    </header>
+
+
+    <aside class="sidebar">
+
+        <div>
+
+            <!-- LOGO -->
+
+            <div class="logo">
+
+                <img src="../FOTOS/Logo colorido (2).png" alt="Logo RNeves Personal Cleaner">
+
+            </div>
+
+
+            <!-- MENU SIDEBAR-->
+
+            <nav>
+
+                <a href="paginainicial.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>Início</span>
+
+                </a>
+
+
+                <a href="meuscursos.html">
+
+                    <i class="fa-solid fa-book"></i>
+
+                    <span>Meus Cursos</span>
+
+                </a>
+
+
+                <a href="curso.html">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                    <span>Cursos</span>
+
+                </a>
+
+
+                <a href="matApoio.html" class="active">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    <span>Material de Apoio</span>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    <span>Suporte</span>
+
+                </a>
+
+
+                <a href="Centificado.html">
+
+                    <i class="fa-solid fa-certificate"></i>
+
+                    <span>Certificado</span>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Configuração</span>
+
+                </a>
+
+            </nav>
+
+        </div>
+
+        <!-- ==================================================
+             SUPORTE
+        ================================================== -->
+
+        <div class="support-card">
+
+            <h4>Precisa de ajuda?</h4>
+
+            <p>
+                Fale conosco pelo WhatsApp
+            </p>
+
+            <button>
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                Falar no WhatsApp
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+
+    <div class="menu-mobile">
+                <a href="Notificaçao.html">
+                    <i class="fa-regular fa-bell"></i>
+                </a>
+                <a href="configuracoes.html">
+                    <i class="fa-solid fa-gear"></i>
+                </a>
+        <a href="./perfil.html"><img src="../FOTOS/Icone-perfil.png" alt="ícone de perfil"></a>
+        <a class="nome" href="#">Olá, Nome do Usuário <img src="../FOTOS/Icone-dropdown.png" alt="ícone dropdown"></a>
+    </div>
+
+    <!--Corpo da página-->
+    <main>
+        <div class="foto">
+            <img src="../FOTOS/Icone-perfil.png" alt="foto-de-perfil">
+            <button class="adicionar-foto">Adicionar Foto</button>
+            <h1>Nome completo</h1>
+        </div>
+
+        <form action="" class="formulario">
+            <h2>Gerenciamento de perfil</h2>
+            <p>Nome Completo</p>
+            <input type="text">
+            <p>CPF</p>
+            <input type="number">
+            <p>E-mail</p>
+            <input type="email">
+            <p>Telefone</p>
+            <input type="tel">
+            <p>Data de Nascimento</p>
+            <input type="date">
+            <p>Sexo</p>
+            <select>
+                <option value="0" disabled selected>Selecione:</option>
+                <option value="1">Masculino</option>
+                <option value="2">Feminino</option>
+                <option value="2">Prefiro não dizer</option>
+            </select>
+            <button class="confirmar">Confirmar alteração</button>
+            <br>
+            <h2>Alterar Senha</h2>
+            <p>Senha antiga</p>
+            <input type="password">
+            <p>Nova Senha</p>
+            <input type="password">
+            <p>Confirmar Nova Senha</p>
+            <input type="password">
+            <button class="confirmar">Confirmar alteração</button>
+            <br>
+            <h2>Alterar Número de Telefone</h2>
+            <p>Número de telefone Antigo</p>
+            <input type="tel">
+            <p>Nova Número de Telefone</p>
+            <input type="tel">
+            <button class="confirmar">Confirmar alteração</button>
+            <br>
+            <h2>Cancelamento de Matrícula</h2>
+            <p>Deseja cancelar a sua matrícula?</p>
+            <select>
+                <option value="0" disabled selected>Selecione...</option>
+                <option value="1">Sim</option>
+                <option value="1">Não</option>
+            </select>
+            <p>Porque você quer cancelar a sua matrícula?</p>
+            <input type="text" class="cancelamento-matricula">
+            <button class="confirmar">Salvar Alterações</button>
+        </form>
+
+
+    </main>
+
+        <footer class="footer">
+            <div class="footer-container">
+        <!-- Logo -->
+
+        <div class="footer-column">
+            <img src="../FOTOS/Logo colorido (2).png" alt="Logo RNeves" class="footer-logo">
+            <p>
+                Plataforma de cursos desenvolvida para capacitar profissionais da limpeza,
+                oferecendo conteúdos práticos, materiais exclusivos e certificados.
+            </p>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-column">
+            <h3>Links</h3>
+            <ul>
+                <li><a href="./paginainicial.html">Início</a></li>
+                <li><a href="./curso.html">Cursos</a></li>
+                <li><a href="./matApoio.html">Material de Apoio</a></li>
+                <li><a href="./Centificado.html">Certificados</a></li>
+                <li><a href="#">Suporte</a></li>
+            </ul>
+        </div>
+
+        <!-- Contato -->
+        <div class="footer-column">
+            <h3>Contato</h3>
+            <p><i class="fa-solid fa-envelope"></i> contato@rneves.com</p>
+            <p><i class="fa-brands fa-whatsapp"></i> (13) 99999-9999</p>
+            <p><i class="fa-solid fa-location-dot"></i> Santos - SP</p>
+        </div>
+
+        <!-- Redes -->
+        <div class="footer-column">
+            <h3>Redes Sociais</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/rneves_clean/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 RNeves Personal Cleaner • Todos os direitos reservados.
+    </div>
+</footer>
+
+
+
+
+
+</body>
+
+</html>

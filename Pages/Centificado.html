@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RNeves Personal Cleaner - Certificados</title>
+    <link
+        rel="stylesheet" href="../CSS/Centificado.css">
+    <link
+        rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img
+                src="../FOTOS/Logo colorido (1).png" alt="Logo">
+        </div>
+
+        <!-- MENU -->
+        <nav>
+            <a href="paginainicial.html">
+                <i class="fa-solid fa-house"></i>
+                Início
+            </a>
+
+            <a href="meuscursos.html">
+                <i class="fa-solid fa-book"></i>
+                Meus Cursos
+            </a>
+
+
+            <a href="curso.html">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Cursos
+            </a>
+
+            <a href="./matApoio.html">
+                <i class="fa-solid fa-folder-open"></i>
+                Material de Apoio
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-headset"></i>
+                Suporte
+            </a>
+
+            <a href="./Centificado.html" class="active">
+                <i class="fa-solid fa-certificate"></i>
+                Certificados
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-gear"></i>
+                Configurações
+            </a>
+        </nav>
+
+        <!-- SUPORTE -->
+        <div class="support-card">
+            <h4>
+                Precisa de ajuda?
+            </h4>
+            <p>
+                Fale conosco pelo WhatsApp
+            </p>
+
+            <button>
+                <i class="fa-brands fa-whatsapp"></i>
+                Falar no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <main class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <!-- PESQUISA --->
+            <div class="search">
+                <input
+                    type="text" placeholder="Pesquisar cursos, materiais...">
+
+                <button>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <!-- ÍCONES DO HEADER -->
+            <div class="header-icons">
+                <a href="Notificaçao.html"> 
+                    <i class="fa-regular fa-bell"></i>
+                </a>
+
+                <a href="perfil.html"> 
+                    <i class="fa-solid fa-gear"></i>
+                </a>
+
+                <img
+                    src="../FOTOS/Foto de perfil 1.2.jpg"alt="Usuário">
+                <span>
+                    Olá, Nome do Usuário
+                </span>
+            </div>
+        </header>
+
+        <!--  CERTIFICADOS -->
+        <section class="certificados">
+            <div class="certificados-titulo">
+                <h1>
+                    Certificados
+                </h1>
+                <div class="certificados-linha"></div>
+
+                <p>
+                    Visualize, baixe e compartilhe seus certificados de conclusão.
+                </p>
+            </div>
+
+            <div class="certificados-card">
+                <div class="certificado-item">
+                    <div class="certificado-imagem">
+                        <img
+                            src="../FOTOS/Curso LIMPP 1.2.png" alt="Certificado de Limpeza Profissional" onclick="abrirCertificado('../FOTOS/certificado-limpeza.jpg')">
+                    </div>
+
+                    <div class="certificado-info">
+                        <h2>
+                            Limpeza Profissional Completa
+                        </h2>
+                        <div class="certificado-botoes">
+                            <button
+                                class="certificado-btn visualizar" onclick="abrirCertificado('../FOTOS/certificado-limpeza.jpg')"  title="Visualizar certificado">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+
+                            <a class="certificado-btn baixar" href="#" download="Certificado-Limpeza-Profissional.jpg" title="Baixar certificado">
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="certificado-data">
+                        <span>
+                            Data de conclusão
+                        </span>
+
+                        <strong>
+                            XX/XX/XX
+                        </strong>
+                    </div>
+
+                    <div class="certificado-horas">
+                        <span>
+                            Carga Horária
+                        </span>
+
+                        <strong>
+                            XXH
+                        </strong>
+                    </div>
+
+                    <div class="certificado-status">
+                        <span>
+                            Status
+                        </span>
+
+                        <strong>
+                            Concluído
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="certificado-item">
+                    <div class="certificado-imagem">
+                        <img src="../FOTOS/Curso ECO 2.jpg" alt="Certificado de Economia" onclick="abrirCertificado('../FOTOS/certificado-economia.jpg')">
+                    </div>
+
+                    <div class="certificado-info">
+                        <h2>
+                            Economia
+                        </h2>
+                        <div class="certificado-botoes">
+                            <button class="certificado-btn visualizar" onclick="abrirCertificado('../FOTOS/certificado-economia.jpg')" title="Visualizar certificado">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+
+                            <a class="certificado-btn baixar" href="#" download="Certificado-Economia.jpg"  title="Baixar certificado">
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="certificado-data">
+                        <span>
+                            Data de conclusão
+                        </span>
+
+                        <strong>
+                            XX/XX/XX
+                        </strong>
+                    </div>
+
+                    <div class="certificado-horas">
+                        <span>
+                            Carga Horária
+                        </span>
+
+                        <strong>
+                            XXH
+                        </strong>
+                    </div>
+
+                    <div class="certificado-status">
+                        <span>
+                            Status
+                        </span>
+
+                        <strong>
+                            Concluído
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="certificado-item">
+                    <div class="certificado-imagem">
+                        <img src="../FOTOS/Curso SOCM 1.jpg"  alt="Certificado de Redes Sociais" onclick="abrirCertificado('../FOTOS/certificado-redes-sociais.jpg')">
+                    </div>
+
+                    <div class="certificado-info">
+                        <h2>
+                            Redes Sociais
+                        </h2>
+                        <div class="certificado-botoes">
+                            <button class="certificado-btn visualizar"  onclick="abrirCertificado('../FOTOS/certificado-redes-sociais.jpg')" title="Visualizar certificado">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+
+                            <a class="certificado-btn baixar"  href="#" download="Certificado-Redes-Sociais.jpg" title="Baixar certificado" >
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="certificado-data">
+                        <span>
+                            Data de conclusão
+                        </span>
+
+                        <strong>
+                            XX/XX/XX
+                        </strong>
+                    </div>
+
+                    <div class="certificado-horas">
+                        <span>
+                            Carga Horária
+                        </span>
+
+                        <strong>
+                            XXH
+                        </strong>
+                    </div>
+
+                    <div class="certificado-status">
+                        <span>
+                            Status
+                        </span>
+
+                        <strong>
+                            Concluído
+                        </strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  MODAL / VISUALIZAÇÃO DO CERTIFICADO -->
+        <div class="certificado-modal"  id="certificadoModal">
+            <div class="certificado-modal-conteudo">
+                <button class="certificado-modal-fechar" onclick="fecharCertificado()" aria-label="Fechar certificado">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+                <img id="certificadoImagemGrande"src="" alt="Certificado ampliado">
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-container">
+        <!-- Logo -->
+
+        <div class="footer-column">
+            <img src="../FOTOS/Logo colorido (2).png" alt="Logo RNeves" class="footer-logo">
+            <p>
+                Plataforma de cursos desenvolvida para capacitar profissionais da limpeza,
+                oferecendo conteúdos práticos, materiais exclusivos e certificados.
+            </p>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-column">
+            <h3>Links</h3>
+            <ul>
+                <li><a href="./paginainicial.html">Início</a></li>
+                <li><a href="./curso.html">Cursos</a></li>
+                <li><a href="./matApoio.html">Material de Apoio</a></li>
+                <li><a href="./Centificado.html">Certificados</a></li>
+                <li><a href="#">Suporte</a></li>
+            </ul>
+        </div>
+
+        <!-- Contato -->
+        <div class="footer-column">
+            <h3>Contato</h3>
+            <p><i class="fa-solid fa-envelope"></i> contato@rneves.com</p>
+            <p><i class="fa-brands fa-whatsapp"></i> (13) 99999-9999</p>
+            <p><i class="fa-solid fa-location-dot"></i> Santos - SP</p>
+        </div>
+
+        <!-- Redes -->
+        <div class="footer-column">
+            <h3>Redes Sociais</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/rneves_clean/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 RNeves Personal Cleaner • Todos os direitos reservados.
+    </div>
+</footer>
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script>
+    /*  ABRIR CERTIFICADO */
+        function abrirCertificado(imagem) {
+
+            const modal =
+                document.getElementById("certificadoModal");
+
+            const imagemGrande =
+                document.getElementById("certificadoImagemGrande");
+
+            imagemGrande.src = imagem;
+
+            modal.classList.add("aberto");
+
+            document.body.style.overflow = "hidden";
+        }
+
+        /* FECHAR CERTIFICADO*/
+        function fecharCertificado() {
+
+            const modal =
+                document.getElementById("certificadoModal");
+
+            modal.classList.remove("aberto");
+
+            document.body.style.overflow = "";
+        }
+
+        /* FECHAR CLICANDO FORA */
+        document
+            .getElementById("certificadoModal")
+            .addEventListener("click", function(event) {
+
+                if (event.target === this) {
+
+                    fecharCertificado();
+                }
+            });
+
+        /* FECHAR COM ESC */
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+
+                fecharCertificado();
+            }
+        });
+    </script>
+</body>
+</html>

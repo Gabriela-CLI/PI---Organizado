@@ -1,0 +1,702 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: #f5f3f5;
+    line-height: 1.6;
+    color: rgb(3, 3, 94);
+    overflow-x: hidden;
+}
+
+/*MENU*/
+
+.menu-nav {
+    background-color: #f5f3f5;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 15px 20px;
+    margin-left: 15%;
+}
+
+.pesquisar {
+    width: 500px;
+    height: 40px;
+    padding: 0 15px;
+    font-size: 16px;
+    border: 1px solid black;
+    border-radius: 10px;
+    transition: border-color 0.3 ease;
+    margin: 0 170px;
+}
+
+.links {
+    display: flex;
+    margin-top: 10px;
+    gap: 20px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+}
+
+a img {
+    width: 50px;
+}
+
+.links .nome {
+    color: black;
+    padding: 20px;
+    display: flex;
+    margin: 0;
+    gap: 2px;
+}
+
+.nome img {
+    width: 1.5rem;
+}
+
+.menu-mobile {
+    display: none;
+    background-color: #F5F3F5;
+}
+
+.menu-mobile a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    border-bottom: 1px solid #1d4ed8;
+}
+
+/*SIDEBAR*/
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #ffffff;
+    border-right: 1px solid #e5e5e5;
+    position: fixed;
+    left: 10px;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 20px;
+    transition: width 0.3s ease;
+}
+
+.sidebar .logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.sidebar .logo img {
+    width: 170px;
+}
+
+.toggle-checkbox:checked+.sidebar .logo img {
+    display: none;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #5b5b5b;
+    font-size: 16px;
+    padding: 15px 18px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: .3s;
+    justify-content: flex-start;
+}
+
+
+.sidebar nav a i {
+    font-size: 18px;
+    width: 20px;
+    text-align: center;
+}
+
+
+.sidebar nav a:hover {
+    background: #bed5df;
+    color: #0d314e;
+}
+
+
+.sidebar nav a.active {
+    background: #0d314e;
+    color: #fff;
+    font-weight: 600;
+}
+
+.support-card {
+    background: #bed5df;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+.toggle-checkbox:checked+.sidebar .support-card {
+    display: none;
+}
+
+
+.support-card h4 {
+    color: #0d314e;
+    margin-bottom: 10px;
+}
+
+
+.support-card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+
+.support-card button {
+    width: 100%;
+    border: none;
+    background: #0d314e;
+    color: #fff;
+    padding: 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+
+.support-card button:hover {
+    background: #9f3f5d;
+}
+
+/*ÁREA PRINCIPAl*/
+
+main {
+    display: grid;
+    grid-template-columns: minmax(300px, 1fr) minmax(300px, 390px);
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px 30px;
+    gap: 60px;
+    align-items: start;
+}
+
+
+/*ÁREA DA FOTO*/
+
+.foto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.foto button {
+    width: 180px;
+    height: 25px;
+    padding: 0;
+    margin-top: 32px;
+    border: none;
+    border-radius: 5px;
+    background: #eeeeee;
+    color: rgb(3, 3, 94);
+    box-shadow: none;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+    max-width: 390px;
+    justify-self: start;
+}
+
+.formulario h2 {
+    font-size: 23px;
+    margin-bottom: 2px;
+    margin-top: 15px;
+}
+
+.formulario p {
+    font-size: 15px;
+}
+
+
+input {
+    width: 100%;
+    height: 21px;
+    border-radius: 5px;
+    padding: 2px 8px;
+    border: 1px solid rgb(3, 3, 94);
+    background: transparent;
+    font-family: inherit;
+    color: rgb(3, 3, 94);
+}
+
+.cancelamento-matricula {
+    width: 100%;
+    height: 100px;
+
+}
+
+select {
+    width: 100%;
+    height: 21px;
+    border-radius: 5px;
+    padding: 2px 8px;
+    border: 1px solid rgb(3, 3, 94);
+    background: transparent;
+    font-family: inherit;
+    color: rgb(3, 3, 94);
+}
+
+.confirmar {
+    width: 180px;
+    height: 25px;
+    padding: 0;
+    margin-top: 32px;
+    border: none;
+    border-radius: 5px;
+    background: #e4e3e3;
+    color: rgb(3, 3, 94);
+    font-weight: 700;
+    box-shadow: none;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* ======================================
+   FOOTER
+====================================== */
+
+.footer{
+
+    margin-top:70px;
+
+    background:#ffffff;
+
+    border-top:1px solid #E8E8E8;
+
+    padding-top:50px;
+
+}
+
+.footer-container{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr;
+
+    gap:40px;
+
+    padding:0 40px 40px;
+
+}
+
+.footer-column h3{
+
+    color:#0d314e;
+
+    margin-bottom:20px;
+
+    font-size:20px;
+
+}
+
+.footer-column p{
+
+    color:#666;
+
+    line-height:28px;
+
+    font-size:15px;
+
+}
+
+.footer-logo{
+
+    width:180px;
+
+    margin-bottom:20px;
+
+}
+
+.footer-column ul{
+
+    list-style:none;
+
+}
+
+.footer-column ul li{
+
+    margin-bottom:14px;
+
+}
+
+.footer-column ul li a{
+
+    text-decoration:none;
+
+    color:#666;
+
+    transition:.3s;
+
+}
+
+.footer-column ul li a:hover{
+
+    color:#0d314e;
+
+    padding-left:6px;
+
+}
+
+.footer-column i{
+
+    color:#0d314e;
+
+    margin-right:8px;
+
+}
+
+.social-icons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:15px;
+
+}
+
+.social-icons a{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#F3EEFF;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.social-icons a i{
+
+    color:#0d314e;
+
+    font-size:18px;
+
+    margin:0;
+
+}
+
+.social-icons a:hover{
+
+    background:#0d314e;
+
+    transform:translateY(-5px);
+
+}
+
+.social-icons a:hover i{
+
+    color:#fff;
+
+}
+
+.footer-bottom{
+
+    text-align:center;
+
+    padding:25px;
+
+    border-top:1px solid #ECECEC;
+
+    color:#888;
+
+    font-size:14px;
+
+}
+
+/*RESPONSIVIDADE*/
+
+@media (max-width: 800px) {
+
+    main {
+        grid-template-columns: 1fr;
+        gap: 40px;
+
+    }
+
+    .foto {
+        order: 1;
+    }
+
+    .formulario {
+        order: 2;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+}
+
+/*MOBILE*/
+
+@media (max-width: 1100px) {
+    main {
+        padding: 30px;
+        grid-template-columns: minmax(250px, 1fr) minmax(280px, 360px);
+        gap: 30px;
+    }
+
+    .foto img {
+        width: min(400px, 90%);
+    }
+
+    .foto h1 {
+        font-size: 27px;
+    }
+
+    .formulario {
+        max-width: 360px;
+    }
+}
+
+@media (max-width: 900px) {
+    main {
+        margin-left: 0;
+
+        width: 100%;
+
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+
+        padding: 30px;
+    }
+
+
+    .foto {
+        order: 1;
+    }
+
+
+    .formulario {
+        order: 2;
+
+        width: 100%;
+        max-width: 600px;
+
+        margin: 0 auto;
+    }
+
+
+    .foto img {
+        width: min(400px, 70vw);
+    }
+
+        .sidebar {
+        display: none;
+    }
+
+        .menu-nav {
+        margin-left: 0;
+        padding: 15px 25px;
+        gap: 20px;
+    }
+
+
+    .pesquisa {
+        flex: 1;
+    }
+
+
+    .pesquisar {
+        width: 100%;
+        max-width: 500px;
+    }
+
+
+    .links {
+        display: none;
+    }
+
+
+    .menu-mobile {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        padding: 10px 20px;
+    }
+
+
+    .menu-mobile a {
+        padding: 0;
+        border: none;
+    }
+
+
+    .menu-mobile a img {
+        width: 40px;
+    }
+
+
+    .menu-mobile .nome {
+        display: flex;
+        align-items: center;
+        color: black;
+        gap: 5px;
+    }
+
+
+    .menu-mobile .nome img {
+        width: 20px;
+    }
+
+}
+
+@media(max-width:600px){
+    main {
+        width: 100%;
+
+        padding: 25px 20px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 40px;
+    }
+
+    .foto {
+        width: 100%;
+    }
+
+
+    .foto img {
+        width: min(300px, 80vw);
+    }
+
+
+    .foto button {
+        width: 180px;
+
+        margin-top: 5px;
+    }
+
+
+    .foto h1 {
+        font-size: 25px;
+    }
+
+    .formulario {
+        width: 100%;
+
+        max-width: none;
+    }
+
+
+    .formulario h2 {
+        font-size: 21px;
+
+        margin-top: 20px;
+    }
+
+
+    .formulario p {
+        font-size: 14px;
+    }
+
+
+    input,
+    select {
+        height: 34px;
+    }
+
+
+    .confirmar {
+        width: 100%;
+
+        height: 35px;
+
+        margin-top: 20px;
+    }
+
+
+    .cancelamento-matricula {
+        height: 100px;
+    }
+
+        .menu-nav {
+        padding: 22px 15px;
+        flex-direction: column;
+        align-items:center;
+        gap: 25px;
+    }
+
+
+    .pesquisar {
+        width: 100%;
+        height: 40px;
+        margin: 0;
+    }
+
+    .menu-mobile {
+        width: 100%;
+        padding: 10px 15px;
+        gap: 25px;
+    }
+
+
+    .menu-mobile a img {
+        width: 35px;
+    }
+
+
+    .menu-mobile .nome {
+        font-size: 14px;
+    }
+
+}
+
+
