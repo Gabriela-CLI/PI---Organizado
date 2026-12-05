@@ -8,104 +8,59 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
 <body>
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
 
-        <div class="logo">
-            <img src="../FOTOS/Logo colorido (1).png" alt="Logo">
-        </div>
+<?php
+include __DIR__ . '/../includes/menu.php';
+?>
 
-        <nav>
-            <a href="paginainicial.html" class="active">
-                <i class="fa-solid fa-house"></i>
-                Início
-            </a>
 
-            <a href="meuscursos.html">
-                <i class="fa-solid fa-book"></i>
-                Meus Cursos
-            </a>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo_principal">
 
-            <a href="curso.html">
-                <i class="fa-solid fa-graduation-cap"></i>
-                Cursos
-            </a>
-
-            <a href="matApoio.html">
-                <i class="fa-solid fa-folder-open"></i>
-                Material de Apoio
-            </a>
-
-            <a href="#">
-                <i class="fa-solid fa-headset"></i>
-                Suporte
-            </a>
-
-            <a href="./Centificado.html">
-                <i class="fa-solid fa-certificate"></i>
-                Certificados
-            </a>
-
-            <a href="#">
-                <i class="fa-solid fa-gear"></i>
-                Configurações
-            </a>
-        </nav>
-
-        <div class="support-card">
-            <h4>Precisa de ajuda?</h4>
-            <p>Fale conosco pelo WhatsApp</p>
-            <button>
-                <i class="fa-brands fa-whatsapp"></i>
-                Falar no WhatsApp
-            </button>
-        </div>
-    </aside>
-
-    <!-- CONTEÚDO -->
-    <main class="container">
-
-        <!-- HEADER -->
-        <header class="header">
-            <div class="search">
+        <!-- CABEÇALHO SUPERIOR -->
+        <header class="cabecalho_superior">
+            <form action="curso.php" method="GET" class="barra_pesquisa">
                 <input
                     type="text"
-                    placeholder="Pesquisar cursos, materiais...">
+                    name="busca"
+                    placeholder="Pesquisar cursos, materiais..."
+                    class="campo_pesquisa">
 
-                <button>
+                <button type="submit" class="btn_pesquisar" aria-label="Pesquisar">
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </button>
-            </div>
+            </form>
 
-            <div class="header-icons">
-                <a href="Notificaçao.html"> 
+
+            <div class="acoes_usuario">
+                <a href="notificacao.php" class="link_icone" title="Notificações"> 
                     <i class="fa-regular fa-bell"></i>
                 </a>
-                <a href="perfil.html">
+                <a href="perfil.html" class="link_icone" title="Configurações">
                     <i class="fa-solid fa-gear"></i>
                 </a>
-                <img src="../FOTOS/Foto de perfil 1.2.jpg" alt="Usuário">
-                <span>Olá, Nome do Usuário</span>
+                <img src="../FOTOS/Foto de perfil 1.2.jpg" alt="Foto do Usuário">
+                <span class="nome_usuario">Olá, Nome do Usuário</span>
             </div>
         </header>
 
         <!-- BOAS VINDAS -->
-        <section class="welcome">
-            <h1>Olá, Nome do Usuário</h1>
-            <p>Que bom ter você aqui novamente!</p>
+        <section class="secao_boas_vindas">
+            <h1 class="titulo_boas_vindas">Olá, Nome do Usuário</h1>
+            <p class="subtitulo_boas_vindas">Que bom ter você aqui novamente!</p>
         </section>
 
         <!-- BANNER -->
-        <section class="banner">
-            <img src="../FOTOS/foto perfil.webp" alt="Banner">
+        <section class="secao_banner">
+            <img src="../FOTOS/foto perfil.webp" alt="Banner da plataforma" class="img_banner">
         </section>
 
-        <button class="btn-explorar">
+        <a href="curso.php" class="btn_explorar">
             Explorar Cursos
-        </button>
+        </a>
 
         <!-- ATALHOS -->
-        <section class="shortcuts">
+        <section class="secao_atalhos">
 
             <div class="shortcut-card">
                 <img src="../FOTOS/Icone Me Curs.png" alt="">
